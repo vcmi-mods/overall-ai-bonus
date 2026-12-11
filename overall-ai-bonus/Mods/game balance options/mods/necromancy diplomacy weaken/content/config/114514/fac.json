@@ -9,7 +9,7 @@
 						{ 
 							"type": "UNDEAD_RAISE_PERCENTAGE", 
 							"val": 5, 
-							"propagator": "PLAYER_PROPAGATOR" 		
+							"propagator": "PLAYER"
 						} 
 					] 
 				}

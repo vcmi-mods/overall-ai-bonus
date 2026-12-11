@@ -58,14 +58,18 @@
 				"valueType" : "BASE_NUMBER"
 			},
 			{
-				"subtype": "soulStealPermanent",
-				"type": "SOUL_STEAL",
+				"subtype": "soulSteal",
+				"addInfo" : {
+					"permanent" : true
+				},
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"limiters" : [
 					"allOf",
 					{
 						"type":"CREATURE_TYPE_LIMITER",
-						"parameters": [ "paadHotFlameElement", false ]
+						"creature" : "paadHotFlameElement",
+						"includeUpgrades" : false
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
@@ -81,14 +85,18 @@
 				]
 			},
 			{
-				"subtype": "soulStealPermanent",
-				"type": "SOUL_STEAL",
+				"subtype": "soulSteal",
+				"addInfo" : {
+					"permanent" : true
+				},
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 1,
 				"limiters" : [
 					"allOf",
 					{
 						"type":"CREATURE_TYPE_LIMITER",
-						"parameters": [ "paadHotFlameElement", false ]
+						"creature" : "paadHotFlameElement",
+						"includeUpgrades" : false
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
